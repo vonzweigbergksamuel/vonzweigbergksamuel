@@ -48,18 +48,18 @@ At Codesquare, we build modern web applications and digital solutions for client
 ### Tools & Infrastructure
 
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge\&logo=docker\&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Alchemy](https://img.shields.io/badge/Alchemy-5c7a3e?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmYmY2ZWEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjkuNSIvPjxwYXRoIGQ9Ik0xMiAyMS4xMjUgTDQuMDk3NSA3LjQzNzUgTDE5LjkwMjUgNy40Mzc1IFoiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxLjMiIGZpbGw9IiNkODgzNWEiIHN0cm9rZT0ibm9uZSIvPjwvc3ZnPg%3D%3D)
-![Paper](https://img.shields.io/badge/Paper-81ACEC?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMSAyMSI%2BPHBhdGggZD0iTTMgMEgyMVYxM0gxM1YzSDNaTTAgM0gzVjEzSDEzVjIxSDBaIiBmaWxsPSIjRjVGNUYwIiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiLz48L3N2Zz4%3D)
-![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Tanstack Query](https://img.shields.io/badge/TanStack_Query-160440?style=for-the-badge\&logo=react-query)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge\&logo=digitalOcean\&logoColor=white)
 ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge\&logo=nginx\&logoColor=white)
+![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=for-the-badge&logo=betterauth&logoColor=white)
+![Tanstack Query](https://img.shields.io/badge/TanStack_Query-160440?style=for-the-badge\&logo=react-query)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge\&logo=figma\&logoColor=white)
+![Paper](https://img.shields.io/badge/Paper-81ACEC?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMSAyMSI%2BPHBhdGggZD0iTTMgMEgyMVYxM0gxM1YzSDNaTTAgM0gzVjEzSDEzVjIxSDBaIiBmaWxsPSIjRjVGNUYwIiBzaGFwZS1yZW5kZXJpbmc9ImNyaXNwRWRnZXMiLz48L3N2Zz4%3D)
 
 ### AI-Assisted Development
 
